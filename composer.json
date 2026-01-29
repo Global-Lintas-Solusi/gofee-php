@@ -1,0 +1,14 @@
+{
+  "name": "gofee/gofee-php",
+  "description": "Official PHP SDK for Gofee API",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Gofee\\SDK\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=7.4"
+  }
+}
